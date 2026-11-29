@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="A terracotta tagine with its cone lid lifted, chickpeas and squash inside" data-band="#451c10" data-band2="#66301c" data-accent="#f7b84b" data-hot="#c43c22">
+  <ellipse cx="110" cy="156" rx="96" ry="8" fill="#00000040"/>
+  <path d="M14 116 Q20 152 110 152 Q200 152 206 116 Z" fill="#a94f2d"/>
+  <ellipse cx="110" cy="116" rx="96" ry="18" fill="#c8643b"/>
+  <ellipse cx="110" cy="116" rx="84" ry="12" fill="#8a3a1c"/>
+  <g fill="#f39c33"><rect x="48" y="106" width="13" height="11" rx="2"/><rect x="104" y="110" width="13" height="11" rx="2"/><rect x="150" y="106" width="13" height="11" rx="2"/><rect x="80" y="114" width="12" height="9" rx="2"/></g>
+  <g fill="#e8c27a" stroke="#c89c4a" stroke-width="1"><circle cx="70" cy="112" r="5"/><circle cx="92" cy="108" r="5"/><circle cx="126" cy="112" r="5"/><circle cx="140" cy="118" r="5"/><circle cx="170" cy="114" r="5"/><circle cx="60" cy="120" r="5"/></g>
+  <g fill="#3f8f3a"><path d="M114 104 q5 -7 10 0 q-5 4 -10 0z"/><path d="M160 104 q5 -7 10 0 q-5 4 -10 0z"/><path d="M64 104 q5 -7 10 0 q-5 4 -10 0z"/></g>
+  <g transform="rotate(-14 110 60)">
+    <path d="M44 86 L104 18 Q110 12 116 18 L176 86 Z" fill="#c8643b"/>
+    <path d="M44 86 Q110 98 176 86 Q110 80 44 86Z" fill="#a94f2d"/>
+    <g fill="none" stroke="#f7b84b" stroke-width="3"><path d="M62 70 Q110 78 158 70"/><path d="M78 52 Q110 58 142 52"/></g>
+    <g fill="#f7d48b"><circle cx="90" cy="64" r="2.5"/><circle cx="110" cy="66" r="2.5"/><circle cx="130" cy="64" r="2.5"/><circle cx="100" cy="46" r="2.2"/><circle cx="120" cy="46" r="2.2"/></g>
+    <circle cx="110" cy="14" r="8" fill="#a94f2d"/>
+  </g>
+</svg>

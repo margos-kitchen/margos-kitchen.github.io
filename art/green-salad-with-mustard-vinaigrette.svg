@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="A wooden bowl of green salad with pear slices, nuts and tomatoes, next to a jar of mustard vinaigrette" data-band="#2f3214" data-band2="#4a4e20" data-accent="#f0c419" data-hot="#b5482a">
+  <ellipse cx="96" cy="156" rx="88" ry="8" fill="#00000040"/>
+  <g fill="#5ea13b"><path d="M22 84 Q30 50 58 60 Q48 80 22 84Z"/><path d="M48 72 Q66 38 96 54 Q78 76 48 72Z"/><path d="M88 66 Q110 36 138 54 Q118 76 88 66Z"/><path d="M124 74 Q150 46 170 66 Q148 84 124 74Z"/></g>
+  <g fill="#7cc04f"><path d="M36 80 Q52 58 78 66 Q60 84 36 80Z"/><path d="M104 70 Q126 54 150 66 Q128 82 104 70Z"/><path d="M70 72 Q90 52 112 62 Q96 80 70 72Z"/></g>
+  <g fill="#3f7d2c"><path d="M60 78 Q72 64 90 70 Q78 84 60 78Z"/><path d="M132 80 Q146 66 162 74 Q150 88 132 80Z"/></g>
+  <g fill="#f2ecb4" stroke="#c8b04a" stroke-width="2"><path d="M84 70 Q96 58 108 72 Q96 76 84 70Z"/><path d="M120 66 Q134 56 142 70 Q130 74 120 66Z"/></g>
+  <g fill="#b07a46"><ellipse cx="66" cy="66" rx="5" ry="4"/><ellipse cx="114" cy="78" rx="5" ry="4"/><ellipse cx="146" cy="70" rx="5" ry="4"/></g>
+  <g fill="#e64a3b"><circle cx="54" cy="72" r="6"/><circle cx="100" cy="60" r="6"/><circle cx="130" cy="82" r="5.5"/></g>
+  <path d="M14 82 Q18 148 92 150 Q166 148 170 82 Z" fill="#c08a52"/>
+  <g fill="none" stroke="#a06c38" stroke-width="2.5"><path d="M26 100 Q92 116 158 100"/><path d="M36 122 Q92 136 148 122"/></g>
+  <ellipse cx="92" cy="82" rx="78" ry="6" fill="#d9a46a"/>
+  <rect x="176" y="72" width="34" height="74" rx="8" fill="#ffffff2e" stroke="#e8f0e0" stroke-width="2.5"/>
+  <path d="M179 102 h28 v36 q0 6 -6 6 h-16 q-6 0 -6 -6z" fill="#e6b422"/>
+  <rect x="179" y="98" width="28" height="6" fill="#f3d36a"/>
+  <g fill="#8a5a12"><circle cx="186" cy="114" r="1.6"/><circle cx="196" cy="120" r="1.6"/><circle cx="190" cy="130" r="1.6"/><circle cx="200" cy="110" r="1.6"/></g>
+  <rect x="174" y="62" width="38" height="12" rx="4" fill="#b5482a"/>
+</svg>

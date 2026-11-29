@@ -1,0 +1,11 @@
+# Public repo: only the generator, its assets and the built site.
+# Everything else in this folder (source/, private/, reference/, briefs/,
+# CLAUDE.md, notes) stays on this Mac.
+/*
+!/.gitignore
+!/build.py
+!/art/
+!/static/
+!/docs/
+.DS_Store
+__pycache__/
