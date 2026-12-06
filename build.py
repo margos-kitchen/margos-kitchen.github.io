@@ -43,10 +43,29 @@ QTY = re.compile(r"^(~?[\d½¼¾⅓⅔][\d½¼¾⅓⅔.,]*(?:\s*–\s*[\d½¼¾�
 TAB = re.compile(r"(?<!\\)\|")
 
 errors = []
+warnings = []
 
 
 def fail(msg):
     errors.append(msg)
+
+
+def private_lists():
+    """Words that must never be published, and 'old => new' replacements."""
+    words, swaps = [], []
+    if REDACT.exists():
+        for line in REDACT.read_text(encoding="utf-8").splitlines():
+            if not line.strip() or line.startswith("#"):
+                continue
+            if "=>" in line:
+                old, _, new = line.partition("=>")
+                swaps.append((old.rstrip(" ") if old.strip() else old, new.strip()))
+            else:
+                words.append(line.strip())
+    return words, swaps
+
+
+PRIVATE_WORDS, REPLACEMENTS = private_lists()
 
 
 def slugify(name):
@@ -67,6 +86,8 @@ def strip_tasks(text):
 
 def clean(text):
     """Drop what never goes public from one line of source text."""
+    for old, new in REPLACEMENTS:
+        text = text.replace(old, new)
     text = TASK_EMOJI.sub("", text)
     text = re.sub(r"~~.*?~~", "", text)
     text = re.sub(r"(?<![\w*])_[^_\n]+_(?![\w*])", "", text)  # italic change notes
@@ -236,18 +257,24 @@ class Plan:
                     self.portions.setdefault(date, []).append((name, text))
 
     def parse_quick(self, section, body):
-        for line in body:
-            s = line.strip()
+        # Items are one per line, or several on a line joined by " · **".
+        entries = [e.strip() for line in body for e in re.split(r"\s·\s(?=\*\*)", line)]
+        for s in entries:
             m = BOLD.match(s)
             if not m:
                 continue
             name, rest, meta = m.group(1).strip(), s[m.end():], ""
             if name.endswith(":"):
                 name, text = name[:-1].strip(), rest.strip()
+            elif ":" in name:
+                self.notes.setdefault(section, []).append(s)
+                continue
             elif re.match(r"\s\(.*?\):", rest):
                 meta, text = re.match(r"\s\((.*?)\):\s*(.*)", rest).groups()
             elif rest.startswith(":"):
                 text = rest[1:].strip()
+            elif not rest.strip():
+                text = ""
             else:
                 self.notes.setdefault(section, []).append(s)
                 continue
@@ -302,7 +329,7 @@ class Site:
                     if b not in self.quick:
                         fail(f"{where}: '**{b}**' isn't in Quick plates, Breakfasts or Snacks")
                 if not names and not bolds:
-                    fail(f"{where}: '{cell}' doesn't link to a recipe or a quick meal")
+                    warnings.append(f"{where}: '{clean(cell)}' has no recipe or quick meal to link to")
 
     def uses(self, recipe):
         """Where a recipe shows up this week: [(date, meal, rest-of-cell or via-quick-name)]."""
@@ -545,9 +572,7 @@ def public_text(html_text):
 
 
 def check_public(pages):
-    terms = []
-    if REDACT.exists():
-        terms = [l.strip() for l in REDACT.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
+    terms = PRIVATE_WORDS
     report = []
     for name, content in pages.items():
         lines = public_text(content)
@@ -625,6 +650,8 @@ def main():
     linked = sum(1 for d in plan.days for c in d["meals"].values() if c not in BLANK)
     print(f"Built {plan.path.name} → docs/  (service worker {version})")
     print(f"  {len(pages)} pages, {len(recipes)} recipes, {linked} meals linked, all checks passed")
+    for w in warnings:
+        print(f"  Not linked: {w}")
     print(f"  Public text for review: {REPORT.relative_to(ROOT)}")
 
 
