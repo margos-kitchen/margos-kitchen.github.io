@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="A tall golden apple cake on a plate with one slice cut, apple chunks inside, a dusting of icing sugar, and a red apple with a leaf" data-band="#22364d" data-band2="#34506e" data-accent="#ffd58a" data-hot="#c8432c">
+  <ellipse cx="104" cy="152" rx="92" ry="9" fill="#00000040"/>
+  <ellipse cx="100" cy="138" rx="90" ry="16" fill="#e8e2d6"/>
+  <ellipse cx="100" cy="135" rx="82" ry="12" fill="#faf6ee"/>
+  <path d="M28 92 L28 124 Q28 138 100 138 Q172 138 172 124 L172 92 Z" fill="#d9a04a"/>
+  <path d="M100 96 L172 92 L172 124 Q172 136 128 138 L100 132 Z" fill="#f6dc9c"/>
+  <path d="M100 96 L100 132" stroke="#c98b38" stroke-width="2"/>
+  <path d="M100 96 L172 92" stroke="#c98b38" stroke-width="2"/>
+  <g fill="#fff6d8" stroke="#e7c77a" stroke-width="1"><rect x="112" y="104" width="12" height="9" rx="2.5"/><rect x="138" y="100" width="12" height="9" rx="2.5" transform="rotate(10 144 104)"/><rect x="152" y="114" width="12" height="9" rx="2.5"/><rect x="122" y="120" width="12" height="9" rx="2.5" transform="rotate(-10 128 124)"/><rect x="106" y="122" width="9" height="8" rx="2.5"/></g>
+  <g fill="#e9c27a"><circle cx="132" cy="112" r="1.6"/><circle cx="148" cy="124" r="1.6"/><circle cx="116" cy="116" r="1.4"/><circle cx="160" cy="104" r="1.4"/><circle cx="140" cy="128" r="1.4"/></g>
+  <path d="M28 92 Q30 74 100 72 Q170 74 172 92 Q170 98 100 96 Q30 98 28 92Z" fill="#c8812e"/>
+  <path d="M28 92 Q30 74 100 72 L100 96 Q30 98 28 92Z" fill="#b8711f"/>
+  <g fill="#e4a64e"><path d="M42 86 q8 -8 18 -2 q-6 6 -18 2z"/><path d="M66 80 q8 -8 18 -2 q-6 6 -18 2z"/><path d="M50 92 q6 -5 12 -1 q-5 4 -12 1z"/><path d="M80 90 q6 -5 12 -1 q-5 4 -12 1z"/><path d="M120 80 q8 -6 16 -1 q-6 5 -16 1z"/><path d="M144 86 q6 -5 14 -1 q-6 4 -14 1z"/></g>
+  <g fill="#ffffffd0"><circle cx="48" cy="84" r="1.3"/><circle cx="60" cy="88" r="1.1"/><circle cx="72" cy="80" r="1.3"/><circle cx="86" cy="86" r="1.1"/><circle cx="94" cy="78" r="1.3"/><circle cx="112" cy="80" r="1.1"/><circle cx="126" cy="84" r="1.3"/><circle cx="140" cy="80" r="1.1"/><circle cx="154" cy="86" r="1.3"/><circle cx="64" cy="92" r="1.1"/><circle cx="104" cy="88" r="1.3"/><circle cx="160" cy="90" r="1.1"/><circle cx="40" cy="90" r="1.1"/><circle cx="80" cy="76" r="1.1"/></g>
+  <circle cx="192" cy="124" r="19" fill="#d3352b"/>
+  <path d="M176 116 q4 -10 14 -10" fill="none" stroke="#ef6a55" stroke-width="4" stroke-linecap="round"/>
+  <path d="M192 106 q0 -8 3 -12" fill="none" stroke="#6b4423" stroke-width="3" stroke-linecap="round"/>
+  <path d="M195 98 q10 -10 18 -4 q-8 10 -18 4z" fill="#5fa83a"/>
+</svg>

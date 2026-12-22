@@ -511,7 +511,11 @@ def build_recipe(r, site):
             what = f"in the {site.inline('**' + via + '**', '../')}" if via else site.inline(rest, "../")
             lines.append(f"<b>{short_day(date)} · {meal.lower()}</b>{' ' + what if what else ''}")
         later.append(f"<div><h3>This week</h3>{li_list(lines)}</div>")
-    portions = [t for ts in site.plan.portions.values() for n, t in ts if n == r.name]
+    # The day's own dish, plus any note there that links to this recipe.
+    portions = [
+        t for ts in site.plan.portions.values() for n, t in ts
+        if n == r.name or any(wiki_target(x)[0] == r.name for x in WIKI.findall(t))
+    ]
     if portions:
         later.append(f"<div><h3>Where the portions go</h3>{li_list(site.inline(t, '../') for t in portions)}</div>")
     for sec in r.extras():
