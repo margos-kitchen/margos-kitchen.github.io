@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="A wide pan of thick tomato and walnut sauce with four eggs, green herbs and crushed walnuts, with a slice of toasted bread" data-band="#5c1f14" data-band2="#7d2f1f" data-accent="#ffd36b" data-hot="#b8341f">
+  <ellipse cx="104" cy="152" rx="96" ry="9" fill="#00000040"/>
+  <path d="M176 92 L214 76" stroke="#1c1a1a" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="96" cy="104" rx="88" ry="42" fill="#2a2626"/>
+  <ellipse cx="96" cy="100" rx="82" ry="37" fill="#3a3434"/>
+  <ellipse cx="96" cy="102" rx="74" ry="31" fill="#c8402a"/>
+  <g fill="#e0603a"><path d="M40 98 q10 -8 20 0 q-10 6 -20 0z"/><path d="M128 120 q10 -8 20 0 q-10 6 -20 0z"/><path d="M140 86 q8 -6 16 0 q-8 5 -16 0z"/><path d="M60 122 q8 -6 16 0 q-8 5 -16 0z"/></g>
+  <g fill="#a6301f"><circle cx="54" cy="110" r="3"/><circle cx="150" cy="104" r="3"/><circle cx="100" cy="128" r="3"/><circle cx="96" cy="78" r="2.5"/></g>
+  <g>
+    <path d="M52 88 Q56 74 72 76 Q88 76 86 90 Q82 100 68 98 Q52 98 52 88Z" fill="#fffaf0"/><circle cx="70" cy="87" r="7.5" fill="#f7b31e"/><circle cx="68" cy="85" r="2.2" fill="#ffe08a"/>
+    <path d="M108 80 Q112 68 128 70 Q144 70 142 84 Q138 94 124 92 Q108 92 108 80Z" fill="#fffaf0"/><circle cx="126" cy="81" r="7.5" fill="#f7b31e"/><circle cx="124" cy="79" r="2.2" fill="#ffe08a"/>
+    <path d="M70 112 Q74 100 90 102 Q106 102 104 116 Q100 126 86 124 Q70 124 70 112Z" fill="#fffaf0"/><circle cx="88" cy="113" r="7.5" fill="#f7b31e"/><circle cx="86" cy="111" r="2.2" fill="#ffe08a"/>
+    <path d="M120 108 Q124 96 140 98 Q156 98 154 112 Q150 122 136 120 Q120 120 120 108Z" fill="#fffaf0"/><circle cx="138" cy="109" r="7.5" fill="#f7b31e"/><circle cx="136" cy="107" r="2.2" fill="#ffe08a"/>
+  </g>
+  <g fill="#9a6232"><path d="M44 106 q3 -4 6 0 q-1 4 -3 3 q-2 1 -3 -3z"/><path d="M100 94 q3 -4 6 0 q-1 4 -3 3 q-2 1 -3 -3z"/><path d="M158 94 q3 -4 6 0 q-1 4 -3 3 q-2 1 -3 -3z"/><path d="M112 124 q3 -4 6 0 q-1 4 -3 3 q-2 1 -3 -3z"/><path d="M90 74 q3 -4 6 0 q-1 4 -3 3 q-2 1 -3 -3z"/></g>
+  <g fill="#3f8f3a"><path d="M58 102 l4 -5 1 5z"/><path d="M104 104 l4 -5 1 5z"/><path d="M146 92 l4 -5 1 5z"/><path d="M120 128 l4 -5 1 5z"/><path d="M76 78 l4 -5 1 5z"/><path d="M48 92 l3 -4 1 4z"/><path d="M160 112 l3 -4 1 4z"/></g>
+  <g fill="#5fae4a"><circle cx="66" cy="104" r="1.5"/><circle cx="112" cy="100" r="1.5"/><circle cx="152" cy="118" r="1.5"/></g>
+  <path d="M168 120 Q170 106 186 106 Q204 104 208 120 L206 146 Q188 150 170 146 Z" fill="#c98b45"/>
+  <path d="M172 122 Q174 112 186 112 Q200 111 203 122 L201 142 Q188 145 174 142 Z" fill="#ecc98a"/>
+  <g fill="#d9a65e"><circle cx="182" cy="126" r="1.4"/><circle cx="194" cy="132" r="1.4"/><circle cx="186" cy="138" r="1.4"/></g>
+</svg>

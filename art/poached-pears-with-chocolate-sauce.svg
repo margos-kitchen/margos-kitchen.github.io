@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="Two whole poached pears standing on a plate with warm chocolate sauce poured over, a cinnamon stick and cardamom pods" data-band="#2a1812" data-band2="#47291d" data-accent="#f3d37a" data-hot="#a8364a">
+  <ellipse cx="110" cy="154" rx="94" ry="8" fill="#00000040"/>
+  <ellipse cx="110" cy="138" rx="96" ry="16" fill="#e8e0da"/>
+  <ellipse cx="110" cy="135" rx="86" ry="12" fill="#fbf8f5"/>
+  <ellipse cx="110" cy="136" rx="62" ry="8" fill="#5a2e1c"/>
+  <g>
+    <path d="M78 40 Q70 52 72 66 Q54 82 56 106 Q58 136 82 136 Q106 136 108 106 Q110 82 92 66 Q94 52 86 40 Z" fill="#e9b94f"/>
+    <path d="M64 96 Q64 118 76 128" fill="none" stroke="#f7d88a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M82 40 q-2 -8 2 -16" fill="none" stroke="#5a3a1e" stroke-width="3" stroke-linecap="round"/>
+    <path d="M84 30 q10 -8 18 -2 q-8 8 -18 2z" fill="#6f9a3a"/>
+    <path d="M74 52 Q82 46 90 52 L92 66 Q100 74 96 84 Q94 92 92 86 Q90 78 88 92 Q86 100 84 90 Q82 76 78 88 Q74 96 74 84 Q70 74 72 66 Z" fill="#4a2414"/>
+    <path d="M78 54 Q82 50 86 54" fill="none" stroke="#7a4228" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M140 46 Q132 58 134 72 Q116 88 118 110 Q120 138 144 138 Q168 138 170 110 Q172 88 154 72 Q156 58 148 46 Z" fill="#e3ad45"/>
+    <path d="M126 100 Q126 120 138 130" fill="none" stroke="#f7d88a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M144 46 q2 -8 -2 -14" fill="none" stroke="#5a3a1e" stroke-width="3" stroke-linecap="round"/>
+    <path d="M136 58 Q144 52 152 58 L154 72 Q162 80 158 90 Q156 98 154 92 Q152 84 150 98 Q148 106 146 96 Q144 82 140 94 Q136 102 136 90 Q132 80 134 72 Z" fill="#4a2414"/>
+    <path d="M140 60 Q144 56 148 60" fill="none" stroke="#7a4228" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(36 146) rotate(-6)"><rect x="-22" y="-4" width="44" height="8" rx="4" fill="#8a4a24"/><rect x="-22" y="-2" width="44" height="2.5" rx="1.2" fill="#b06a3a"/></g>
+  <g fill="#9bb06a"><ellipse cx="186" cy="146" rx="5" ry="3.2" transform="rotate(20 186 146)"/><ellipse cx="198" cy="142" rx="5" ry="3.2" transform="rotate(-15 198 142)"/></g>
+  <g fill="#f3d37a"><path d="M188 40 l2 5 5 .6 -4 3.4 1 5 -4 -2.4 -4 2.4 1 -5 -4 -3.4 5 -.6z"/><circle cx="30" cy="48" r="2"/><circle cx="200" cy="72" r="1.6"/></g>
+</svg>
